@@ -18,13 +18,15 @@ legend {
   font-weight: bold;
 }
 .personal-info-form,
-.education-form {
+.education-form,
+.work-experience-form {
   display: flex;
   flex-direction: column;
   gap: 0.7rem;
 }
 .personal-info-form input,
-.education-form input {
+.education-form input,
+.work-experience-form input {
   padding: 0.5rem;
   border-radius: 8px;
   border: 1px solid #504d4d;

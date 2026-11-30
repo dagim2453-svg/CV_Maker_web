@@ -1,12 +1,14 @@
-import { Skills } from "./skills";
 import { PersonalForm } from "./PersonalForm";
 import { EducationForm } from "./EducationForm";
+import { Skills } from "./skills";
+import { WorkExperience } from "./WorkExperience";
 export default function FormPanel() {
   return (
     <>
       <PersonalForm />
       <EducationForm />
       <Skills />
+      <WorkExperience />
     </>
   );
 }

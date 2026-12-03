@@ -12,11 +12,46 @@ export function PersonalForm({ personal, onchange }) {
             value={personal.name}
             onChange={onchange}
           />
-          <input type="email" name="" id="" placeholder="email" />
-          <input type="number" name="" id="" placeholder="phone number" />
-          <input type="text" name="" id="" placeholder="linkedIn" />
-          <input type="text" name="" id="" placeholder="github" />
-          <input type="text" name="" id="" placeholder="location" />
+          <input
+            type="email"
+            name="email"
+            value={personal.email}
+            onChange={onchange}
+            id=""
+            placeholder="email"
+          />
+          <input
+            type="number"
+            name="phone"
+            value={personal.phone}
+            onChange={onchange}
+            id=""
+            placeholder="phone number"
+          />
+          <input
+            type="text"
+            name="linkedIn"
+            value={personal.linkedIn}
+            onChange={onchange}
+            id=""
+            placeholder="linkedIn"
+          />
+          <input
+            type="text"
+            name="github"
+            value={personal.github}
+            onChange={onchange}
+            id=""
+            placeholder="github"
+          />
+          <input
+            type="text"
+            name="location"
+            value={personal.location}
+            onChange={onchange}
+            id=""
+            placeholder="location"
+          />
         </form>
       </fieldset>
     </>

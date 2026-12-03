@@ -4,7 +4,7 @@ export const initialCvData = {
     email: "",
     phone: "",
     location: "",
-    linkedin: "",
+    linkedIn: "",
     github: "",
   },
   education: [{ id: 1, school: "", degree: "", field: "", from: "", to: "" }],

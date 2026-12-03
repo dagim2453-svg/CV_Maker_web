@@ -1,4 +1,4 @@
-import { initialCvData, sampleCvData } from "./data";
+import { initialCvData } from "./data";
 import { useState } from "react";
 import FormPanel from "./components/FormPanel";
 import { CVpreview } from "./components/CVpreview";

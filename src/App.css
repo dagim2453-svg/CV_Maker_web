@@ -1,8 +1,8 @@
-fieldset {
-  padding: 1.2rem;
-  border-radius: 8px;
+* {
+  margin: 0;
+  padding: 0;
 }
-legend {
+body {
   font-family:
     system-ui,
     -apple-system,
@@ -15,6 +15,13 @@ legend {
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+}
+
+fieldset {
+  padding: 1.2rem;
+  border-radius: 8px;
+}
+legend {
   font-weight: bold;
 }
 .personal-info-form,
@@ -34,4 +41,18 @@ legend {
 .personal-info-form input:focus,
 .education-from input:focus {
   outline-color: rgb(8, 44, 73);
+}
+.cv-section {
+  min-height: 70vh;
+  border: 1px solid rgb(97, 95, 95);
+}
+.cv-header {
+  height: 70px;
+  background-color: rgb(8, 44, 73);
+  padding: 0.7rem;
+  text-align: center;
+  color: whitesmoke;
+}
+.cv-header .additional-info {
+  color: antiquewhite;
 }

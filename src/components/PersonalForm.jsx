@@ -1,4 +1,4 @@
-export function PersonalForm({ personal, onchange }) {
+export function PersonalForm({ personal, onChange }) {
   return (
     <>
       <fieldset className="personal-info-fieldset">
@@ -10,13 +10,13 @@ export function PersonalForm({ personal, onchange }) {
             id=""
             placeholder="name"
             value={personal.name}
-            onChange={onchange}
+            onChange={onChange}
           />
           <input
             type="email"
             name="email"
             value={personal.email}
-            onChange={onchange}
+            onChange={onChange}
             id=""
             placeholder="email"
           />
@@ -24,7 +24,7 @@ export function PersonalForm({ personal, onchange }) {
             type="number"
             name="phone"
             value={personal.phone}
-            onChange={onchange}
+            onChange={onChange}
             id=""
             placeholder="phone number"
           />
@@ -32,7 +32,7 @@ export function PersonalForm({ personal, onchange }) {
             type="text"
             name="linkedIn"
             value={personal.linkedIn}
-            onChange={onchange}
+            onChange={onChange}
             id=""
             placeholder="linkedIn"
           />
@@ -40,7 +40,7 @@ export function PersonalForm({ personal, onchange }) {
             type="text"
             name="github"
             value={personal.github}
-            onChange={onchange}
+            onChange={onChange}
             id=""
             placeholder="github"
           />
@@ -48,7 +48,7 @@ export function PersonalForm({ personal, onchange }) {
             type="text"
             name="location"
             value={personal.location}
-            onChange={onchange}
+            onChange={onChange}
             id=""
             placeholder="location"
           />

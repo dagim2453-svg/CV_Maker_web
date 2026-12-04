@@ -10,18 +10,31 @@ function App() {
   function handlePersonalChange(e) {
     const { name, value } = e.target;
     setCvData((prev) => ({
-      prev,
+      ...prev,
       personal: {
         ...prev.personal,
         [name]: value,
       },
     }));
   }
+  function handleEducationalChange(e) {
+    const { name, value } = e.target;
+    setCvData((prev) => ({
+      ...prev,
+      educational: prev.educational.map((item) =>
+        item.id === 1 ? { ...item, [name]: value } : item,
+      ),
+    }));
+  }
 
   return (
     <>
       <CVpreview cvData={cvData} />
-      <FormPanel cvData={cvData} onPersonalChange={handlePersonalChange} />
+      <FormPanel
+        cvData={cvData}
+        onPersonalChange={handlePersonalChange}
+        onEducationalChange={handleEducationalChange}
+      />
     </>
   );
 }

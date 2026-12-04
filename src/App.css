@@ -56,3 +56,21 @@ legend {
 .cv-header .additional-info {
   color: antiquewhite;
 }
+.cv-section {
+  padding: 1rem;
+}
+.cv-section h3 {
+  text-align: center;
+  margin: 0.5rem 0;
+}
+.cv-section .education-content {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 0.4rem;
+  gap: 1rem;
+  border-bottom: 1px solid #504d4d;
+}
+.education-content .left-div {
+  display: flex;
+  align-items: center;
+}

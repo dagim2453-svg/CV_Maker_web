@@ -7,7 +7,8 @@ export const initialCvData = {
     linkedIn: "",
     github: "",
   },
-  education: [{ id: 1, school: "", degree: "", field: "", from: "", to: "" }],
+  educational: [{ id: 1, school: "", degree: "", field: "", from: "", to: "" }],
+
   experience: [
     { id: 1, company: "", role: "", from: "", to: "", description: "" },
   ],

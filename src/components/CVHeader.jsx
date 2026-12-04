@@ -1,23 +1,31 @@
 export default function CVHeader({ personal }) {
-  if (!personal) {
-    return null;
-  }
   return (
     <>
       <section className="cv-header">
-        <h2>{personal.name}</h2>
+        {personal.name.trim() !== "" && <h2>{personal.name}</h2>}
 
         <div className="additional-info">
-          <span>
-            {personal.email} <strong>| </strong>
-          </span>
-          <span>
-            {personal.phone} <strong>| </strong>
-          </span>
-          <span>{personal.location}</span>
+          {personal.email.trim() !== "" && (
+            <span>
+              {personal.email} <strong>| </strong>
+            </span>
+          )}
+
+          {personal.phone.trim() !== "" && (
+            <span>
+              {personal.phone} <strong>| </strong>
+            </span>
+          )}
+
+          {personal.location.trim() !== "" && <span>{personal.location}</span>}
+
           <div>
-            <span>LinkedIn : {personal.linkedIn}</span>
-            <span> Github: {personal.github}</span>
+            {personal.linkedIn.trim() !== "" && (
+              <span>LinkedIn : {personal.linkedIn}</span>
+            )}
+            {personal.github.trim() !== "" && (
+              <span> Github: {personal.github}</span>
+            )}
           </div>
         </div>
       </section>

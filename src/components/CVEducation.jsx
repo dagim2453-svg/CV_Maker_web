@@ -1,40 +1,45 @@
-export function CVEducation({ educational }) {
-  const hasEducationalInput =
-    educational[0].from.trim() !== "" ||
-    educational[0].to.trim() !== "" ||
-    educational[0].school.trim() !== "" ||
-    educational[0].degree.trim() !== "" ||
-    educational[0].field.trim() !== "";
+function hasAnyValue(entry) {
+  return (
+    entry.school.trim() !== "" ||
+    entry.degree.trim() !== "" ||
+    entry.field.trim() !== "" ||
+    entry.from.trim() !== "" ||
+    entry.to.trim() !== ""
+  );
+}
+
+export function CVEducation({ educational = [] }) {
+  const filledEntries = educational.filter(hasAnyValue);
+
+  if (filledEntries.length === 0) {
+    return null;
+  }
 
   return (
     <>
-      <section className="education-section">
-        {hasEducationalInput && <h3>Education</h3>}
+      {filledEntries.map((entry) => (
+        <section key={entry.id} className="education-section">
+          <h3>Education</h3>
 
-        <div className="education-content">
-          <div className="left-div">
-            {educational[0].from !== "" && (
-              <p className="start-date">{educational[0].from}</p>
-            )}
-            {educational[0].to !== "" && (
-              <p className="end-date">-{educational[0].to}</p>
-            )}
-          </div>
+          <div id={entry.id} className="education-content">
+            <div className="left-div">
+              {entry.from !== "" && <p className="start-date">{entry.from}</p>}
+              {entry.to !== "" && <p className="end-date">-{entry.to}</p>}
+            </div>
 
-          <div className="right-div">
-            <div className="school-name">
-              {educational[0].school.trim() !== "" && (
-                <strong>{educational[0].school} </strong>
+            <div className="right-div">
+              <div className="school-name">
+                {entry.school.trim() !== "" && <strong>{entry.school} </strong>}
+              </div>
+              {entry.field.trim() !== "" && (
+                <div className="field-degree">
+                  {entry.degree} in {entry.field}
+                </div>
               )}
             </div>
-            {educational[0].field.trim() !== "" && (
-              <div className="field-degree">
-                {educational[0].degree} in {educational[0].field}
-              </div>
-            )}
           </div>
-        </div>
-      </section>
+        </section>
+      ))}
     </>
   );
 }

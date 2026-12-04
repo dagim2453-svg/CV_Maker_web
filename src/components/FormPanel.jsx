@@ -6,6 +6,8 @@ export default function FormPanel({
   cvData,
   onPersonalChange,
   onEducationalChange,
+  onAddEducation,
+  onRemoveEducation,
 }) {
   return (
     <>
@@ -13,6 +15,8 @@ export default function FormPanel({
       <EducationForm
         educational={cvData.educational}
         onChange={onEducationalChange}
+        onAdd={onAddEducation}
+        onRemove={onRemoveEducation}
       />
       <Skills />
       <WorkExperience />

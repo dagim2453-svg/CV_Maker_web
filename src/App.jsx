@@ -17,13 +17,37 @@ function App() {
       },
     }));
   }
-  function handleEducationalChange(e) {
+  function handleEducationalChange(id, e) {
     const { name, value } = e.target;
     setCvData((prev) => ({
       ...prev,
       educational: prev.educational.map((item) =>
-        item.id === 1 ? { ...item, [name]: value } : item,
+        item.id === id ? { ...item, [name]: value } : item,
       ),
+    }));
+  }
+
+  function handleAddEducation() {
+    console.log("add clicked");
+    setCvData((prev) => ({
+      ...prev,
+      educational: [
+        ...prev.educational,
+        {
+          id: Date.now(),
+          school: "",
+          degree: "",
+          field: "",
+          from: "",
+          to: "",
+        },
+      ],
+    }));
+  }
+  function handleRemoveEducation(id) {
+    setCvData((prev) => ({
+      ...prev,
+      educational: prev.educational.filter((entry) => entry.id !== id),
     }));
   }
 
@@ -34,6 +58,8 @@ function App() {
         cvData={cvData}
         onPersonalChange={handlePersonalChange}
         onEducationalChange={handleEducationalChange}
+        onAddEducation={handleAddEducation}
+        onRemoveEducation={handleRemoveEducation}
       />
     </>
   );

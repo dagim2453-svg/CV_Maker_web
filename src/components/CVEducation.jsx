@@ -17,10 +17,9 @@ export function CVEducation({ educational = [] }) {
 
   return (
     <>
+      <h3>Education</h3>
       {filledEntries.map((entry) => (
         <section key={entry.id} className="education-section">
-          <h3>Education</h3>
-
           <div id={entry.id} className="education-content">
             <div className="left-div">
               {entry.from !== "" && <p className="start-date">{entry.from}</p>}

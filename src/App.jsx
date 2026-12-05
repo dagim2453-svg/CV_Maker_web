@@ -51,6 +51,40 @@ function App() {
     }));
   }
 
+  function handleExperienceChange(id, e) {
+    const { name, value } = e.target;
+    setCvData((prev) => ({
+      ...prev,
+      experience: prev.experience.map((item) =>
+        item.id === id ? { ...item, [name]: value } : item,
+      ),
+    }));
+  }
+  function handleAddExperience() {
+    console.log("add clicked");
+    setCvData((prev) => ({
+      ...prev,
+      experience: [
+        ...prev.experience,
+        {
+          id: Date.now(),
+          company: "",
+          role: "",
+          from: "",
+          to: "",
+          description: "",
+        },
+      ],
+    }));
+  }
+
+  function handleRemoveExperience(id) {
+    setCvData((prev) => ({
+      ...prev,
+      experience: prev.experience.filter((entry) => entry.id !== id),
+    }));
+  }
+
   return (
     <>
       <CVpreview cvData={cvData} />
@@ -60,6 +94,9 @@ function App() {
         onEducationalChange={handleEducationalChange}
         onAddEducation={handleAddEducation}
         onRemoveEducation={handleRemoveEducation}
+        onExperienceChange={handleExperienceChange}
+        onAddExperience={handleAddExperience}
+        onRemoveExperience={handleRemoveExperience}
       />
     </>
   );

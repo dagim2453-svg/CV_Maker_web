@@ -7,24 +7,28 @@ export default function CVHeader({ personal }) {
         <div className="additional-info">
           {personal.email.trim() !== "" && (
             <span>
-              {personal.email} <strong>| </strong>
+              {personal.email} <strong> | </strong>
             </span>
           )}
 
-          {personal.phone.trim() !== "" && (
+          {personal.phone.trim() !== "" && <span>{personal.phone}</span>}
+
+          {personal.location.trim() !== "" && (
             <span>
-              {personal.phone} <strong>| </strong>
+              <strong>| </strong>
+              {personal.location}
             </span>
           )}
-
-          {personal.location.trim() !== "" && <span>{personal.location}</span>}
 
           <div>
             {personal.linkedIn.trim() !== "" && (
               <span>LinkedIn : {personal.linkedIn}</span>
             )}
             {personal.github.trim() !== "" && (
-              <span> Github: {personal.github}</span>
+              <span>
+                <strong> | </strong>
+                Github: {personal.github}
+              </span>
             )}
           </div>
         </div>

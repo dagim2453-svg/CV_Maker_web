@@ -1,13 +1,16 @@
 import { PersonalForm } from "./PersonalForm";
 import { EducationForm } from "./EducationForm";
 import { Skills } from "./skills";
-import { WorkExperience } from "./WorkExperience";
+import { WorkExperienceForm } from "./WorkExperienceForm";
 export default function FormPanel({
   cvData,
   onPersonalChange,
   onEducationalChange,
   onAddEducation,
   onRemoveEducation,
+  onExperienceChange,
+  onAddExperience,
+  onRemoveExperience,
 }) {
   return (
     <>
@@ -19,7 +22,12 @@ export default function FormPanel({
         onRemove={onRemoveEducation}
       />
       <Skills />
-      <WorkExperience />
+      <WorkExperienceForm
+        experience={cvData.experience}
+        onChange={onExperienceChange}
+        onAdd={onAddExperience}
+        onRemove={onRemoveExperience}
+      />
     </>
   );
 }

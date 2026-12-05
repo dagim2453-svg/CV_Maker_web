@@ -43,7 +43,9 @@ legend {
   outline-color: rgb(8, 44, 73);
 }
 .cv-section {
+  background-color: rgb(253, 245, 235);
   min-height: 70vh;
+  padding: 0 !important;
   border: 1px solid rgb(97, 95, 95);
 }
 .cv-header {
@@ -63,14 +65,21 @@ legend {
   text-align: center;
   margin: 0.5rem 0;
 }
-.cv-section .education-content {
+.cv-section .education-content,
+.cv-section .experience-content {
   display: flex;
   justify-content: space-between;
+  padding: 0.5rem;
   padding-bottom: 0.4rem;
   gap: 1rem;
   border-bottom: 1px solid #504d4d;
 }
-.education-content .left-div {
+.education-content .left-div,
+.experience-content .left-div {
   display: flex;
   align-items: center;
+}
+.education-content .right-div,
+.experience-content .right-div {
+  text-align: end;
 }

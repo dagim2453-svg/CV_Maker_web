@@ -11,6 +11,7 @@ export default function FormPanel({
   onExperienceChange,
   onAddExperience,
   onRemoveExperience,
+  onAddSkill,
 }) {
   return (
     <>
@@ -21,13 +22,14 @@ export default function FormPanel({
         onAdd={onAddEducation}
         onRemove={onRemoveEducation}
       />
-      <Skills />
+
       <WorkExperienceForm
         experience={cvData.experience}
         onChange={onExperienceChange}
         onAdd={onAddExperience}
         onRemove={onRemoveExperience}
       />
+      <Skills skills={cvData.skills} onAdd={onAddSkill} />
     </>
   );
 }

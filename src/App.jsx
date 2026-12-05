@@ -28,7 +28,6 @@ function App() {
   }
 
   function handleAddEducation() {
-    console.log("add clicked");
     setCvData((prev) => ({
       ...prev,
       educational: [
@@ -84,6 +83,15 @@ function App() {
       experience: prev.experience.filter((entry) => entry.id !== id),
     }));
   }
+  function handleAddSkill(newSkill) {
+    if (typeof newSkill !== "string") return;
+    const trimmed = newSkill.trim();
+    if (!trimmed) return;
+    setCvData((prev) => ({
+      ...prev,
+      skills: [...prev.skills, trimmed],
+    }));
+  }
 
   return (
     <>
@@ -97,6 +105,7 @@ function App() {
         onExperienceChange={handleExperienceChange}
         onAddExperience={handleAddExperience}
         onRemoveExperience={handleRemoveExperience}
+        onAddSkill={handleAddSkill}
       />
     </>
   );

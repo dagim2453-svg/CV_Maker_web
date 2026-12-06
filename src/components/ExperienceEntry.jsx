@@ -49,7 +49,7 @@ export function ExperienceEntry({ entry, index, onChange, onRemove }) {
           <input
             type="text"
             name="description"
-            value={entry.field}
+            value={entry.description}
             onChange={(e) => onChange(entry.id, e)}
             id=""
             placeholder="description"

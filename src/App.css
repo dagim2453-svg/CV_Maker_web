@@ -139,7 +139,7 @@ legend {
 }
 .education-content .right-div,
 .experience-content .right-div {
-  text-align: end;
+  width: 25ch;
 }
 .cv-skills-section {
   padding: 0.7rem;

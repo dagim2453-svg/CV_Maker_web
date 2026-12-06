@@ -1,9 +1,10 @@
 export function PersonalForm({ personal, onChange }) {
   return (
     <>
-      <fieldset className="personal-info-fieldset">
-        <legend>Personal Info</legend>
-        <form action="" className="personal-info-form">
+      <div className="personal-info-form">
+        <fieldset className="personal-info-fieldset">
+          <legend>Personal Info</legend>
+
           <input
             type="text"
             name="name"
@@ -52,8 +53,8 @@ export function PersonalForm({ personal, onChange }) {
             id=""
             placeholder="location"
           />
-        </form>
-      </fieldset>
+        </fieldset>{" "}
+      </div>
     </>
   );
 }

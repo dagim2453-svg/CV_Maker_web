@@ -19,12 +19,12 @@ export const sampleCvData = {
   personal: {
     name: "Dagim Mathewos",
     email: "dagim2453@gmail.com",
-    phone: "+251 945 202 453",
+    phone: "0945202453",
     location: "Arba Minch, Ethiopia",
-    linkedin: "",
+    linkedIn: "linekdin.com/dagim-matthew",
     github: "github.com/dagim2453-svg",
   },
-  education: [
+  educational: [
     {
       id: 1,
       school: "Arba Minch University",

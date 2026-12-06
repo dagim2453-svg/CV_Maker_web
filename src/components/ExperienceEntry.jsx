@@ -1,7 +1,7 @@
 export function ExperienceEntry({ entry, index, onChange, onRemove }) {
   return (
     <>
-      <form action="" className="experience-form">
+      <div className="experience-form">
         <div className="entry-header">
           <h4>Experience #{index + 1}</h4>
           <button
@@ -53,20 +53,7 @@ export function ExperienceEntry({ entry, index, onChange, onRemove }) {
           id=""
           placeholder="description"
         />
-      </form>
+      </div>
     </>
   );
 }
-
-// return <>
-//   <fieldset className="work-experience-fieldset">
-//       <legend>Work Experience</legend>
-//       <form action="" className="work-experience-form">
-//         <input type="text" name="" id="" placeholder="company" />
-//         <input type="text" name="" id="" placeholder="role" />
-//         <input type="text" name="" id="" placeholder="start date" />
-//         <input type="text" name="" id="" placeholder="end date" />
-//         <textarea name="" id="" placeholder="Description"></textarea>
-//       </form>
-//     </fieldset>
-//   </>

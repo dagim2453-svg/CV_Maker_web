@@ -1,4 +1,4 @@
-import { initialCvData } from "./data";
+import { initialCvData, sampleCvData } from "./data";
 import { useState } from "react";
 import FormPanel from "./components/FormPanel";
 import { CVpreview } from "./components/CVpreview";
@@ -92,7 +92,18 @@ function App() {
       skills: [...prev.skills, trimmed],
     }));
   }
-
+  function handleRemoveSkill(indexToRemove) {
+    setCvData((prev) => ({
+      ...prev,
+      skills: prev.skills.filter((_, idx) => idx !== indexToRemove),
+    }));
+  }
+  function handleLoadSample() {
+    setCvData(sampleCvData);
+  }
+  function handleClearCV() {
+    setCvData(initialCvData);
+  }
   return (
     <>
       <CVpreview cvData={cvData} />
@@ -106,6 +117,9 @@ function App() {
         onAddExperience={handleAddExperience}
         onRemoveExperience={handleRemoveExperience}
         onAddSkill={handleAddSkill}
+        onRemoveSkill={handleRemoveSkill}
+        onLoadSample={handleLoadSample}
+        onhandleClearCv={handleClearCV}
       />
     </>
   );

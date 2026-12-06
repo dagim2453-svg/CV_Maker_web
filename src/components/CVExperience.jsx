@@ -8,7 +8,7 @@ function hasAnyValue(entry) {
   );
 }
 
-export function CVExperience({ experience = [] }) {
+export default function CVExperience({ experience = [] }) {
   const filledEntries = experience.filter(hasAnyValue);
 
   if (filledEntries.length === 0) {

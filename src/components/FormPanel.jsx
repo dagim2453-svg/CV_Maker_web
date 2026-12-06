@@ -12,9 +12,29 @@ export default function FormPanel({
   onAddExperience,
   onRemoveExperience,
   onAddSkill,
+  onRemoveSkill,
+  onLoadSample,
+  onhandleClearCv,
 }) {
   return (
     <>
+      <form className="form-panel"></form>
+      <div className="panel-actions">
+        <button
+          type="button"
+          className="load-sample-btn"
+          onClick={onLoadSample}
+        >
+          Load preview
+        </button>
+        <button
+          type="button"
+          className="clear-cv-btn"
+          onClick={onhandleClearCv}
+        >
+          Clear All
+        </button>
+      </div>
       <PersonalForm personal={cvData.personal} onChange={onPersonalChange} />
       <EducationForm
         educational={cvData.educational}
@@ -29,7 +49,11 @@ export default function FormPanel({
         onAdd={onAddExperience}
         onRemove={onRemoveExperience}
       />
-      <Skills skills={cvData.skills} onAdd={onAddSkill} />
+      <Skills
+        skills={cvData.skills}
+        onAdd={onAddSkill}
+        onRemove={onRemoveSkill}
+      />
     </>
   );
 }

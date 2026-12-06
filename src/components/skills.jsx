@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export function Skills({ onAdd }) {
+export function Skills({ skills = [], onAdd, onRemove }) {
   const [skillInput, setSkillInput] = useState("");
   function handleAddClick() {
     const trimmed = skillInput.trim();
@@ -25,6 +25,16 @@ export function Skills({ onAdd }) {
         <button type="button" onClick={handleAddClick}>
           Add
         </button>
+        <div className="skills-form-list">
+          {skills.map((skill, index) => (
+            <span key={`${skill}-${index}`} className="skill">
+              {skill}
+              <button type="button" onClick={() => onRemove(index)}>
+                Remove
+              </button>
+            </span>
+          ))}
+        </div>
       </fieldset>
     </>
   );

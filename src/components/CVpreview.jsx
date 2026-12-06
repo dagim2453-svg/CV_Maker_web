@@ -1,7 +1,7 @@
 import CVHeader from "./CVHeader";
 import { CVEducation } from "./CVEducation";
 import CVSkills from "./CVSkills";
-import { CVExperience } from "./CVExperience";
+import CVExperience from "./CVExperience";
 export function CVpreview({ cvData }) {
   return (
     <>

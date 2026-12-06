@@ -6,8 +6,8 @@ export default function CVSkills({ skills = [] }) {
   }
   return (
     <>
+      {skills !== "" && <h3>Skills</h3>}
       <div className="cv-skills-section">
-        {skills !== "" && <h3>Skills</h3>}
         <div className="cv-skills-list">
           {skills.map((skill, index) => (
             <span key={`${skill}-${index}`} className="skill">

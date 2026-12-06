@@ -30,8 +30,8 @@ export const sampleCvData = {
       school: "Arba Minch University",
       degree: "B.Sc.",
       field: "Software Engineering",
-      from: "2024",
-      to: "2028",
+      from: " Sep 2024",
+      to: "Jul 2028",
     },
   ],
   experience: [

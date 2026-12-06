@@ -18,42 +18,50 @@ export default function FormPanel({
 }) {
   return (
     <>
-      <form className="form-panel"></form>
-      <div className="panel-btns">
-        <button
-          type="button"
-          className="load-sample-btn"
-          onClick={onLoadSample}
-        >
-          Load preview
-        </button>
-        <button
-          type="button"
-          className="clear-cv-btn"
-          onClick={onhandleClearCv}
-        >
-          Clear All
-        </button>
-      </div>
-      <PersonalForm personal={cvData.personal} onChange={onPersonalChange} />
-      <EducationForm
-        educational={cvData.educational}
-        onChange={onEducationalChange}
-        onAdd={onAddEducation}
-        onRemove={onRemoveEducation}
-      />
+      <div className="form-panel">
+        <div className="panel-btns">
+          <button
+            type="button"
+            className="load-sample-btn"
+            onClick={onLoadSample}
+          >
+            Load preview
+          </button>
+          <button
+            type="button"
+            className="clear-cv-btn"
+            onClick={onhandleClearCv}
+          >
+            Clear All
+          </button>
+          <button
+            type="button"
+            className="print-btn"
+            onClick={() => window.print()}
+          >
+            Download/Print CV
+          </button>
+        </div>
+        <PersonalForm personal={cvData.personal} onChange={onPersonalChange} />
+        <EducationForm
+          educational={cvData.educational}
+          onChange={onEducationalChange}
+          onAdd={onAddEducation}
+          onRemove={onRemoveEducation}
+        />
 
-      <ExperienceForm
-        experience={cvData.experience}
-        onChange={onExperienceChange}
-        onAdd={onAddExperience}
-        onRemove={onRemoveExperience}
-      />
-      <Skills
-        skills={cvData.skills}
-        onAdd={onAddSkill}
-        onRemove={onRemoveSkill}
-      />
+        <ExperienceForm
+          experience={cvData.experience}
+          onChange={onExperienceChange}
+          onAdd={onAddExperience}
+          onRemove={onRemoveExperience}
+        />
+        <Skills
+          skills={cvData.skills}
+          onAdd={onAddSkill}
+          onRemove={onRemoveSkill}
+        />
+      </div>
     </>
   );
 }

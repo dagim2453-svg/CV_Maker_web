@@ -106,21 +106,23 @@ function App() {
   }
   return (
     <>
-      <CVpreview cvData={cvData} />
-      <FormPanel
-        cvData={cvData}
-        onPersonalChange={handlePersonalChange}
-        onEducationalChange={handleEducationalChange}
-        onAddEducation={handleAddEducation}
-        onRemoveEducation={handleRemoveEducation}
-        onExperienceChange={handleExperienceChange}
-        onAddExperience={handleAddExperience}
-        onRemoveExperience={handleRemoveExperience}
-        onAddSkill={handleAddSkill}
-        onRemoveSkill={handleRemoveSkill}
-        onLoadSample={handleLoadSample}
-        onhandleClearCv={handleClearCV}
-      />
+      <div className="main-container">
+        <FormPanel
+          cvData={cvData}
+          onPersonalChange={handlePersonalChange}
+          onEducationalChange={handleEducationalChange}
+          onAddEducation={handleAddEducation}
+          onRemoveEducation={handleRemoveEducation}
+          onExperienceChange={handleExperienceChange}
+          onAddExperience={handleAddExperience}
+          onRemoveExperience={handleRemoveExperience}
+          onAddSkill={handleAddSkill}
+          onRemoveSkill={handleRemoveSkill}
+          onLoadSample={handleLoadSample}
+          onhandleClearCv={handleClearCV}
+        />
+        <CVpreview cvData={cvData} />
+      </div>
     </>
   );
 }

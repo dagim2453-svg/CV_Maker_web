@@ -24,8 +24,26 @@ fieldset {
 legend {
   font-weight: bold;
 }
-.personal-info-form,
-.education-form,
+.panel-btns {
+  padding: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}
+.panel-btns button {
+  padding: 0.5rem 0.7rem;
+  border-radius: 7px;
+  font-size: 14px;
+  border: transparent;
+}
+.panel-btns .load-sample-btn {
+  background-color: rgb(9, 51, 77);
+}
+.panel-btns .clear-cv-btn {
+  background-color: rgb(143, 22, 46);
+}
+.personal-info-fieldset,
 .work-experience-form {
   display: flex;
   flex-direction: column;
@@ -33,10 +51,31 @@ legend {
 }
 .personal-info-form input,
 .education-form input,
-.work-experience-form input {
+.experience-form input {
   padding: 0.5rem;
   border-radius: 8px;
   border: 1px solid #504d4d;
+}
+.education-entry-header,
+.experience-entry-header {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.7rem;
+}
+.education-entry-header button,
+.experience-entry-header button {
+  padding: 0.1rem 0.5rem;
+  border-color: transparent;
+  border-radius: 5px;
+  background-color: rgb(143, 22, 46);
+  color: white;
+  font-weight: 500;
+}
+.education-input-field,
+.experience-input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 .personal-info-form input:focus,
 .education-from input:focus {
@@ -82,4 +121,54 @@ legend {
 .education-content .right-div,
 .experience-content .right-div {
   text-align: end;
+}
+.cv-skills-section {
+  padding: 0.7rem;
+}
+.cv-skills-list span {
+  padding: 0.1rem 0.3rem;
+  background-color: rgb(199, 199, 99);
+  border-radius: 5px;
+  font-weight: 500;
+}
+.skills-form-list button {
+  margin-left: 0.3rem;
+}
+.skills-input-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.skills-input-container > * {
+  padding: 0.2rem 0.4rem;
+}
+.skills-input-container .add-skill-btn,
+.add-experience-btn,
+.add-education-btn {
+  background-color: rgb(8, 68, 8);
+  color: white;
+  font-weight: 500;
+  border-color: transparent;
+  padding-inline: 1rem;
+  border-radius: 4px;
+}
+.add-experience-btn,
+.add-education-btn {
+  padding: 0.2rem 0.4rem;
+  margin-top: 0.5rem;
+}
+.cv-skills-list,
+.skills-form-list {
+  display: flex;
+  gap: 1rem;
+}
+.skills-form-list .skill {
+  padding: 0.1rem 0.25rem;
+  background-color: rgb(199, 199, 99);
+  border-radius: 7px;
+}
+.skills-form-list button {
+  background-color: transparent;
+  border: none;
+  font-weight: bold;
 }

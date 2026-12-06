@@ -14,23 +14,30 @@ export function Skills({ skills = [], onAdd, onRemove }) {
     <>
       <fieldset>
         <legend>Skills</legend>
-        <input
-          type="text"
-          name=""
-          id=""
-          value={skillInput}
-          onChange={(e) => setSkillInput(e.target.value)}
-          placeholder="Enter your skill"
-        />
-        <button type="button" onClick={handleAddClick}>
-          Add
-        </button>
+        <div className="skills-input-container">
+          <input
+            className="skills-input"
+            type="text"
+            name=""
+            id=""
+            value={skillInput}
+            onChange={(e) => setSkillInput(e.target.value)}
+            placeholder="Enter your skill"
+          />
+          <button
+            type="button"
+            className="add-skill-btn"
+            onClick={handleAddClick}
+          >
+            Add
+          </button>
+        </div>
         <div className="skills-form-list">
           {skills.map((skill, index) => (
             <span key={`${skill}-${index}`} className="skill">
               {skill}
               <button type="button" onClick={() => onRemove(index)}>
-                Remove
+                X
               </button>
             </span>
           ))}

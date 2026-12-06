@@ -53,7 +53,7 @@ export function PersonalForm({ personal, onChange }) {
             id=""
             placeholder="location"
           />
-        </fieldset>{" "}
+        </fieldset>
       </div>
     </>
   );

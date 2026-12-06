@@ -1,13 +1,8 @@
 import { ExperienceEntry } from "./ExperienceEntry";
-export function WorkExperienceForm({
-  experience = [],
-  onChange,
-  onAdd,
-  onRemove,
-}) {
+export function ExperienceForm({ experience = [], onChange, onAdd, onRemove }) {
   return (
     <fieldset className="experience-fieldset">
-      <legend>Education</legend>
+      <legend>Experience</legend>
       {experience.map((entry, index) => (
         <ExperienceEntry
           key={entry.id}
@@ -17,7 +12,7 @@ export function WorkExperienceForm({
           onRemove={onRemove}
         />
       ))}
-      <button type="button" className="add-education-btn" onClick={onAdd}>
+      <button type="button" className="add-experience-btn" onClick={onAdd}>
         + Add Experience
       </button>
     </fieldset>

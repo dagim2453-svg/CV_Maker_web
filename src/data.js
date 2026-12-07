@@ -31,7 +31,15 @@ export const sampleCvData = {
       degree: "B.Sc.",
       field: "Software Engineering",
       from: " Sep 2024",
-      to: "Jul 2028",
+      to: "Present",
+    },
+    {
+      id: 2,
+      school: "UDACITY",
+      degree: "Certificate",
+      field: "Web Development",
+      from: " Jun 2024",
+      to: "Sep 2025",
     },
   ],
   experience: [
@@ -43,6 +51,15 @@ export const sampleCvData = {
       to: "Oct 2026",
       description:
         "Built responsive user interfaces with React and JavaScript.",
+    },
+     {
+      id: 2,
+      company: "ABC software solutions",
+      role: "UI/UX Designer",
+      from: "Apr 2025",
+      to: "Nov 2026",
+      description:
+        "Designed and built attractive websites that gets the attention of the users",
     },
   ],
   skills: ["React", "JavaScript", "HTML5", "CSS3"],
